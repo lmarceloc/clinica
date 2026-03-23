@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 
 /* ─── Intersection Observer hook ─── */
 function useReveal(threshold = 0.15) {
@@ -662,6 +663,7 @@ function App() {
       <CTA />
       <Footer />
       <FloatingWhatsApp />
+      <Analytics />
     </>
   )
 }
