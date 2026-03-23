@@ -614,7 +614,7 @@ function Footer() {
 
         {/* Bottom */}
         <div className="border-t border-surface-dim/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-surface-dim/50">© 2025 Sua Clínica. Todos os direitos reservados.</p>
+          <p className="text-xs text-surface-dim/50">© 2026 Sua Clínica. Todos os direitos reservados. por <a href="https://agenciabyte.com/" className="text-surface-dim/70 hover:text-surface-dim transition-colors">Agencia Byte</a></p>
           <a href="#" className="text-xs text-surface-dim/50 hover:text-surface-dim transition-colors">
             Políticas de Privacidade
           </a>
